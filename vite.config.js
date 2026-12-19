@@ -8,5 +8,5 @@ export default defineConfig({
     apply: "serve",
   },
   plugins: [react()],
-  base: "/hw-01/",
+  base: "/hw-02/",
 });
